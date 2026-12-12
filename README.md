@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Prefix Sum
 |  |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0856-score-of-parentheses](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/lavigupta88/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Stack
